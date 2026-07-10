@@ -1,0 +1,56 @@
+grad = {"A+": 4, "A": 3.7, "B+": 3.4, "B": 3, "C+": 2.7, "C": 2.3, "C-": 2, "D+": 1.7, "D": 1.3, "D-": 1, "E": 0}
+
+
+
+user = str(input("Enter your grad: (A+) (A) (B+) (B) (C+) (C) (C-) (D+) (D) (D-) or (E to EXIT) ")).upper()
+while user not in grad:
+    print("Wrong")
+    user = str(input("Enter your grad: (A+) (A) (B+) (B) (C+) (C) (C-) (D+) (D) (D-) or (E to EXIT) ")).upper()
+
+
+score = 0
+
+
+while True :
+    if user == "E":
+        print("Goodbye")
+        break
+    elif user == "A+":
+        score += grad["A+"]
+        print(score)
+    elif user == "A":
+        score += grad["A"]
+        print(score)
+    elif user == "B+":
+        score += grad["B+"]
+        print(score)
+    elif user == "B":
+        score += grad["B"]
+        print(score)
+    elif user == "C+":
+        score += grad["C+"]
+        print(score)
+    elif user == "C":
+        score += grad["C"]
+        print(score)
+    elif user == "C-":
+        score += grad["C-"]
+        print(score)
+    elif user == "D+":
+        score += grad["D+"]
+        print(score)
+    elif user == "D":
+        score += grad["D"]
+        print(score)
+    elif user == "D-":
+        score += grad["D-"]
+        print(score)
+    user = str(input("Enter your grad: (A+) (A) (B+) (B) (C+) (C) (C-) (D+) (D) (D-) or (E to EXIT) ")).upper()
+    while user not in grad:
+        print("Wrong")
+        user = str(input("Enter your grad: (A+) (A) (B+) (B) (C+) (C) (C-) (D+) (D) (D-) or (E to EXIT) ")).upper()
+
+score = score / 10
+print(f"Your GPA is {score}")
+
+   
